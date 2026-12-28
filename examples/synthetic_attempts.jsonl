@@ -1,0 +1,9 @@
+{"task_id":"code-001","model":"example-agent-a","category":"code-generation","trial":1,"passed":true,"score":1.0}
+{"task_id":"code-001","model":"example-agent-a","category":"code-generation","trial":2,"passed":false,"score":0.4}
+{"task_id":"code-001","model":"example-agent-a","category":"code-generation","trial":3,"passed":true,"score":0.9}
+{"task_id":"reason-002","model":"example-agent-a","category":"reasoning","trial":1,"passed":true,"score":0.8}
+{"task_id":"reason-002","model":"example-agent-a","category":"reasoning","trial":2,"passed":true,"score":0.9}
+{"task_id":"code-001","model":"example-agent-b","category":"code-generation","trial":1,"passed":false,"score":0.0}
+{"task_id":"code-001","model":"example-agent-b","category":"code-generation","trial":2,"passed":false,"score":0.2}
+{"task_id":"reason-002","model":"example-agent-b","category":"reasoning","trial":1,"passed":true,"score":0.7}
+{"task_id":"reason-002","model":"example-agent-b","category":"reasoning","trial":2,"passed":false,"score":0.5}
